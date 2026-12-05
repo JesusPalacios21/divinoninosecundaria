@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>AZAIRUS 2026 · Invitación</title>
+    <meta name="theme-color" content="#052a12" />
+    <meta property="og:title" content="AZAIRUS 2026 · Invitación" />
+    <meta
+      property="og:description"
+      content="Camino hacia un nuevo destino · 12 de diciembre"
+    />
+    <meta
+      property="og:image"
+      content="https://TU-DOMINIO.vercel.app/img/head.jpg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;0,700;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&family=Cinzel:wght@600;700;800&family=Playfair+Display:wght@800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <linearGradient
+          id="gold"
+          gradientUnits="userSpaceOnUse"
+          x1="0"
+          y1="0"
+          x2="420"
+          y2="0"
+        >
+          <stop offset="0" stop-color="#9a7418" />
+          <stop offset=".25" stop-color="#f3dc8e" />
+          <stop offset=".5" stop-color="#b8892a" />
+          <stop offset=".75" stop-color="#f3dc8e" />
+          <stop offset="1" stop-color="#9a7418" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <canvas id="fx"></canvas>
+    <div id="gate">
+      <div class="logo">
+        <img
+          src="img/insignia.png"
+          alt="Insignia del colegio"
+          onerror="this.remove()"
+        />
+      </div>
+      <p class="cap">Estás invitado</p>
+      <div
+        class="az lt"
+        role="img"
+        aria-label="AZAIRUS, camino hacia un nuevo destino"
+      >
+        <svg class="o1" viewBox="0 0 420 64" aria-hidden="true">
+          <g
+            fill="none"
+            stroke="url(#gold)"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          >
+            <path class="dr" d="M26 32H176" />
+            <path class="dr" d="M244 32H394" />
+          </g>
+          <path class="fade" d="M12 32l15-6v12z" fill="url(#gold)" />
+          <path class="fade" d="M408 32l-15-6v12z" fill="url(#gold)" />
+          <g class="star">
+            <path
+              d="M210 2L216 26L232 32L216 38L210 62L204 38L188 32L204 26Z"
+              fill="url(#gold)"
+            />
+            <path
+              d="M210 15l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"
+              transform="rotate(45 210 32)"
+              fill="#f6e3a1"
+              opacity=".9"
+            />
+            <circle cx="210" cy="32" r="3" fill="#fff8dc" />
+          </g>
+        </svg>
+        <p class="name" aria-hidden="true">
+          <span style="--n: 0">A</span><span style="--n: 1">Z</span
+          ><span style="--n: 2">A</span><span style="--n: 3">I</span
+          ><span style="--n: 4">R</span><span style="--n: 5">U</span
+          ><span style="--n: 6">S</span>
+        </p>
+        <svg class="o2" viewBox="0 0 420 24" aria-hidden="true">
+          <g
+            fill="none"
+            stroke="url(#gold)"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <path class="dr" d="M24 12H186" />
+            <path class="dr" d="M234 12H396" />
+          </g>
+          <path class="fade" d="M210 2l10 10-10 10-10-10z" fill="url(#gold)" />
+          <path class="fade" d="M194 8l4 4-4 4-4-4z" fill="url(#gold)" />
+          <path class="fade" d="M226 8l4 4-4 4-4-4z" fill="url(#gold)" />
+        </svg>
+        <p class="az-sub">“Camino hacia un nuevo destino”</p>
+        <svg class="o3" viewBox="0 0 420 72" aria-hidden="true">
+          <g
+            fill="none"
+            stroke="url(#gold)"
+            stroke-width="2.6"
+            stroke-linecap="round"
+          >
+            <path
+              class="dr"
+              d="M200 38C172 38 162 16 138 16C112 16 104 44 126 48C142 51 150 36 140 31"
+            />
+            <path
+              class="dr"
+              d="M200 38C178 54 160 62 136 62C122 62 114 58 108 52"
+            />
+            <g transform="translate(420 0) scale(-1 1)">
+              <path
+                class="dr"
+                d="M200 38C172 38 162 16 138 16C112 16 104 44 126 48C142 51 150 36 140 31"
+              />
+              <path
+                class="dr"
+                d="M200 38C178 54 160 62 136 62C122 62 114 58 108 52"
+              />
+            </g>
+          </g>
+          <path
+            class="fade"
+            d="M210 8L216 36L210 66L204 36Z"
+            fill="url(#gold)"
+          />
+        </svg>
+      </div>
+      <button class="btn" id="open">Abrir invitación</button>
+    </div>
+    <button id="mus" aria-label="Activar o silenciar música">🔊</button>
+
+    <header id="hero">
+      <div class="ph">
+        <div
+          class="bg"
+          style="
+            background-image:
+              url(&quot;img/fondoo.avif&quot;),
+              linear-gradient(170deg, #2fb85a, #0b5a2a 55%, #052a12);
+          "
+        ></div>
+        <div class="hc">
+          <p class="cap" style="--i: 0">Nos graduamos</p>
+          <div
+            class="az dk"
+            style="--i: 1"
+            role="img"
+            aria-label="AZAIRUS, camino hacia un nuevo destino"
+          >
+            <svg class="o1" viewBox="0 0 420 64" aria-hidden="true">
+              <g
+                fill="none"
+                stroke="url(#gold)"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              >
+                <path class="dr" d="M26 32H176" />
+                <path class="dr" d="M244 32H394" />
+              </g>
+              <path class="fade" d="M12 32l15-6v12z" fill="url(#gold)" />
+              <path class="fade" d="M408 32l-15-6v12z" fill="url(#gold)" />
+              <g class="star">
+                <path
+                  d="M210 2L216 26L232 32L216 38L210 62L204 38L188 32L204 26Z"
+                  fill="url(#gold)"
+                />
+                <path
+                  d="M210 15l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"
+                  transform="rotate(45 210 32)"
+                  fill="#f6e3a1"
+                  opacity=".9"
+                />
+                <circle cx="210" cy="32" r="3" fill="#fff8dc" />
+              </g>
+            </svg>
+            <p class="name" aria-hidden="true">
+              <span style="--n: 0">A</span><span style="--n: 1">Z</span
+              ><span style="--n: 2">A</span><span style="--n: 3">I</span
+              ><span style="--n: 4">R</span><span style="--n: 5">U</span
+              ><span style="--n: 6">S</span>
+            </p>
+            <svg class="o2" viewBox="0 0 420 24" aria-hidden="true">
+              <g
+                fill="none"
+                stroke="url(#gold)"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path class="dr" d="M24 12H186" />
+                <path class="dr" d="M234 12H396" />
+              </g>
+              <path
+                class="fade"
+                d="M210 2l10 10-10 10-10-10z"
+                fill="url(#gold)"
+              />
+              <path class="fade" d="M194 8l4 4-4 4-4-4z" fill="url(#gold)" />
+              <path class="fade" d="M226 8l4 4-4 4-4-4z" fill="url(#gold)" />
+            </svg>
+            <p class="az-sub">“Camino hacia un nuevo destino”</p>
+          </div>
+          <p class="cap d" style="--i: 2">12 · Diciembre · 2026</p>
+          <p class="cap d" style="--i: 3; margin-top: 8px; opacity: 0.85">
+            I.E.P. N.º 22774 “Divino Niño Jesús” · Pueblo Nuevo
+          </p>
+        </div>
+      </div>
+      <div class="pn">
+        <p>Promoción AZAIRUS 2026</p>
+        <span class="hrt">✦</span>
+      </div>
+    </header>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">Nos complace invitarte</h2>
+        <div class="ln rv"></div>
+        <p class="txt rv">
+          Con inmensa alegría culminamos nuestra etapa escolar.
+        </p>
+        <p class="txt rv">
+          Nos honra invitarte a compartir con nosotros la ceremonia y la fiesta
+          de nuestra promoción.
+        </p>
+        <p class="txt rv" style="color: var(--blue)">
+          Tu presencia hará este recuerdo aún más especial.
+        </p>
+        <div class="stf rv">
+          <p class="cap">Invitado especial</p>
+          <p class="pr">Dr. Jimmy Mendoza Vasquez</p>
+          <p class="cap">Tutora</p>
+          <p class="pr">Liz Huaroto Guerra</p>
+          <p class="cap">Padrinos</p>
+          <p class="pr">Por confirmar</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Falta muy poco</h2>
+        <div class="ln rv"></div>
+        <div class="cd rv">
+          <div><b id="d">0</b><span>Días</span></div>
+          <div><b id="h">0</b><span>Horas</span></div>
+          <div><b id="m">0</b><span>Min</span></div>
+          <div><b id="s">0</b><span>Seg</span></div>
+        </div>
+        <div class="row rv" style="margin-top: 34px">
+          <a
+            class="btn"
+            target="_blank"
+            rel="noopener"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Promoci%C3%B3n+AZAIRUS+-+I.E.P.+22774+Divino+Ni%C3%B1o+Jes%C3%BAs&dates=20261212T230000Z/20261213T040000Z&location=Local+de+recepciones+Copacabana,+Av.+Sucre+912,+San+Isidro,+Pueblo+Nuevo"
+            >Guardar en calendario</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Nuestra promoción</h2>
+        <div class="ln rv"></div>
+        <p class="hint rv">Toca la foto para verla en grande</p>
+        <div class="gal rv">
+          <div
+            class="gstage"
+            id="gstage"
+            tabindex="0"
+            aria-label="Fotos de la promoción"
+          ></div>
+          <button class="gb gp" id="pv" aria-label="Foto anterior">‹</button>
+          <button class="gb gn" id="nx" aria-label="Foto siguiente">›</button>
+        </div>
+        <div class="thumbs rv" id="thumbs"></div>
+        <div class="pb"><i id="pbi"></i></div>
+        <p class="cnt" id="cnt"></p>
+      </div>
+    </section>
+    <div id="lb" role="dialog" aria-label="Foto ampliada">
+      <img id="lbi" alt="" /><button aria-label="Cerrar">×</button>
+    </div>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Programa</h2>
+        <div class="ln rv"></div>
+        <div class="tl">
+          <div class="rv">
+            <b>6:00 pm</b>
+            <article>
+              <h3>Recepción</h3>
+              <span>Bienvenida y acomodo de familias e invitados</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>6:30 pm</b>
+            <article>
+              <h3>Apertura de la ceremonia</h3>
+              <span>Presentación de los promocionados</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>7:00 pm</b>
+            <article>
+              <h3>Palabras de honor</h3>
+              <span>Tutora, invitado especial y padrinos</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>7:30 pm</b>
+            <article>
+              <h3>Entrega de diplomas</h3>
+              <span>Recuerdos y regalos de los padrinos</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:15 pm</b>
+            <article>
+              <h3>Vals con los padres</h3>
+              <span>Un baile y un abrazo muy especial</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:45 pm</b>
+            <article>
+              <h3>Brindis y cena de gala</h3>
+              <span>Compartimos la mesa en familia</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>9:30 pm</b>
+            <article>
+              <h3>Baile y fiesta</h3>
+              <span>¡A celebrar nuestro nuevo destino!</span>
+            </article>
+          </div>
+        </div>
+        <p
+          class="rv"
+          style="opacity: 0.75; margin-top: 14px; font-size: 0.9rem"
+        >
+          Horarios referenciales
+        </p>
+      </div>
+    </section>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">¿Dónde será?</h2>
+        <div class="ln rv"></div>
+        <div class="card rv">
+          <p class="scr">Local de Recepciones Copacabana</p>
+          <p class="cap" style="margin: 8px 0">
+            Av. Sucre N.º 912 · San Isidro · Pueblo Nuevo
+          </p>
+          <p style="margin-bottom: 18px">Sábado 12 de diciembre · 6:00 p. m.</p>
+          <a
+            class="btn rb"
+            target="_blank"
+            rel="noopener"
+            href="https://www.google.com/maps/search/?api=1&query=Local+de+recepciones+Copacabana+Av+Sucre+912+San+Isidro+Pueblo+Nuevo+Chincha+Peru"
+            >Cómo llegar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Detalles</h2>
+        <div class="ln rv"></div>
+        <div class="g3">
+          <div class="rv">
+            <i aria-hidden="true">👔</i>
+            <h3>Vestimenta</h3>
+            <p>Elegante para todos los invitados.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">🎓</i>
+            <h3>Invitado especial</h3>
+            <p>Nos acompañará el Dr. Jimmy Mendoza Vasquez.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">⏰</i>
+            <h3>Puntualidad</h3>
+            <p>Llega unos minutos antes de las 6:00 p. m.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">📸</i>
+            <h3>Fotos</h3>
+            <p>Habrá un espacio para el recuerdo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue" id="rsvp">
+      <div class="in">
+        <h2 class="scr rv">Confirma tu asistencia</h2>
+        <div class="ln rv"></div>
+        <form class="rv" onsubmit="return false;">
+          <label
+            >Tu nombre<input
+              id="nm"
+              placeholder="Nombre y apellido"
+              autocomplete="name"
+          /></label>
+          <label
+            >Personas que asistirán<select id="ng">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select></label
+          >
+          <div class="row">
+            <button class="btn" id="yes" type="button">Sí, asistiré</button>
+            <button class="btn ol" id="no" type="button">No podré ir</button>
+          </div>
+          <div class="row" style="margin-top: 0">
+            <button class="btn ol" id="sh" type="button">
+              Compartir invitación
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer
+      class="band blue"
+      style="padding-bottom: 100px; background: #052a12"
+    >
+      <div class="in rv">
+        <p class="scr">Gracias por ser parte de nuestra historia</p>
+        <p class="cap" style="margin-top: 14px">AZAIRUS 2026</p>
+        <p style="opacity: 0.7">
+          I.E.P. N.º 22774 “Divino Niño Jesús” · Pueblo Nuevo
+        </p>
+      </div>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>
